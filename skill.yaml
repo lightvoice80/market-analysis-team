@@ -1,0 +1,5 @@
+name: "market_analysis_team"
+title: "Market Analysis Team"
+description: "Analyze a stock, market, economy or policy question with a TradingAgents-style team of specialist agents, weighed into one sourced view. Use for stock analysis, macro or economy questions, and politics or policy impact on markets."
+category: "Work and knowledge"
+include_in_prompt: true
